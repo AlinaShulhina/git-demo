@@ -1,8 +1,4 @@
 meow
-<<<<<<< HEAD
-=======
-meow
->>>>>>> 2b414e4 (finish second part)
 
 hello git
 hello
